@@ -1,0 +1,100 @@
+/* TAMPILAN BARU: SOFT BROWN / EARTHY THEME - Khas Jawa */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0e68c; /* KHAKI Coklat Muda */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+.game-container {
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 16px;
+    border: 1px solid #e6e6e6; 
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15); /* Shadow Lebih Khas */
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Warna Utama: Coklat Emas (Amber) */
+.primary-color {
+    color: #cc8800; 
+}
+.primary-bg {
+    background-color: #cc8800; 
+}
+.primary-border {
+    border-color: #cc8800;
+}
+
+/* Opsi Tombol */
+.button-option {
+    background-color: #ffffff;
+    border: 2px solid #b8860b; 
+    color: #584128; 
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 8px;
+    transition: all 0.2s;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    text-transform: uppercase;
+    /* Flexing the options for better alignment on small screens */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50px;
+    text-align: center;
+}
+.button-option:hover:not(:disabled) {
+    background-color: #faebd7; 
+    color: #8B4513; 
+    border-color: #8B4513;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Tombol Benar & Salah */
+.correct-btn {
+    background-color: #10b981 !important; 
+    color: white !important;
+    border-color: #059669 !important;
+}
+.incorrect-btn {
+    background-color: #ef4444 !important; 
+    color: white !important;
+    border-color: #b91c1c !important;
+}
+
+/* Feedback Message */
+.correct-msg {
+    background-color: #10b981; 
+}
+.incorrect-msg {
+    background-color: #ef4444; 
+}
+
+/* Styling for the large timer number */
+#timer-display {
+    font-weight: 900;
+    font-size: 2.25rem; 
+    line-height: 1;
+}
+
+/* Styling for Morse Code Display */
+#morse-display {
+    background-color: #fff8e1; /* Very light yellow/cream */
+    border-left: 4px solid #cc8800; /* Darker Amber/Brown Accent */
+    text-align: center;
+}
+
+/* Next Button Styles */
+.next-correct {
+    background-color: #10b981 !important;
+    border-color: #059669 !important;
+}
+.next-default {
+    background-color: #cc8800 !important; 
+    border-color: #a06a00 !important;
+}
